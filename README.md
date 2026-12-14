@@ -29,7 +29,7 @@ Projekt nie wymaga instalacji żadnych zależności ani serwera bazodanowego.
    ```
 2. Otwórz plik `index.html` bezpośrednio w dowolnej przeglądarce internetowej (lub uruchom lokalny serwer statyczny, np. Live Server w VS Code).
 
-## Skład zespołu (02-Grupa-02)
+## Skład zespołu (Grupa-02)
 
 | Imię i nazwisko | Rola w projekcie | Zakres prac |
 |---|---|---|
