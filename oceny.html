@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Średnia ocen - Niezbędnik Studenta</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="index.html" class="brand">Niezbędnik Studenta</a>
+      <nav class="nav">
+        <a href="index.html">Start</a>
+        <a href="oceny.html" class="active">Średnia ocen</a>
+        <a href="zadania.html">Zadania</a>
+        <a href="timer.html">Timer</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <h1>Kalkulator średniej ocen</h1>
+      <p class="muted">Dodaj przedmioty, wpisz ocenę oraz wagę ECTS, aby policzyć średnią ważoną.</p>
+
+      <form id="grade-form" class="form-row">
+        <input type="text" id="subject-name" placeholder="Nazwa przedmiotu" required>
+        <select id="grade-value" required>
+          <option value="2.0">2.0</option>
+          <option value="3.0" selected>3.0</option>
+          <option value="3.5">3.5</option>
+          <option value="4.0">4.0</option>
+          <option value="4.5">4.5</option>
+          <option value="5.0">5.0</option>
+        </select>
+        <input type="number" id="ects-value" placeholder="ECTS" min="1" max="30" value="4" required>
+        <button type="submit" class="btn">Dodaj przedmiot</button>
+      </form>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Przedmiot</th>
+            <th>Ocena</th>
+            <th>ECTS</th>
+            <th>Akcja</th>
+          </tr>
+        </thead>
+        <tbody id="grades-body"></tbody>
+      </table>
+
+      <div class="summary-box">
+        <span>Średnia ważona: <span id="weighted-avg">0.00</span></span>
+        <span>Suma ECTS: <span id="total-ects">0</span></span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">Niezbędnik Studenta — moduł średniej ocen</div>
+  </footer>
+
+  <script src="js/oceny.js"></script>
+</body>
+</html>
