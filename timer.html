@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Timer nauki - Niezbędnik Studenta</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="index.html" class="brand">Niezbędnik Studenta</a>
+      <nav class="nav">
+        <a href="index.html">Start</a>
+        <a href="oceny.html">Średnia ocen</a>
+        <a href="zadania.html">Zadania</a>
+        <a href="timer.html" class="active">Timer</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <h1>Timer nauki</h1>
+      <p class="muted">Prosty czasomierz do nauki w blokach 25 minut z 5-minutową przerwą.</p>
+
+      <div class="timer-controls">
+        <button type="button" id="mode-study" class="btn">Nauka (25 min)</button>
+        <button type="button" id="mode-break" class="btn btn-secondary">Przerwa (5 min)</button>
+      </div>
+
+      <div class="timer-display" id="time-display">25:00</div>
+
+      <div class="timer-controls">
+        <button type="button" id="start-btn" class="btn">Start</button>
+        <button type="button" id="pause-btn" class="btn btn-secondary">Pauza</button>
+        <button type="button" id="reset-btn" class="btn btn-secondary">Reset</button>
+      </div>
+
+      <div class="summary-box">
+        <span>Tryb: <span id="mode-label">Nauka</span></span>
+        <span>Ukończone sesje nauki: <span id="sessions-count">0</span></span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">Niezbędnik Studenta — moduł timera nauki</div>
+  </footer>
+
+  <script src="js/timer.js"></script>
+</body>
+</html>
